@@ -16,10 +16,10 @@
 ## 💡 Daily Quote
 <pre>
 Today's insight:  
-  It's better to be unhappy alone than unhappy with someone - so far. 
+  The ideal man bears the accidents of life with dignity and grace, making the best of circumstances. 
 </pre>
 The Daily Quote will be updated automatically every 30 minutes!! [How can I do that?](https://github.com/dinosore0/dinosore0)
-## 🌟 Experiences (1732 days)
+## 🌟 Experiences (1733 days)
 
 ### 🧮 Programming languages
 
