@@ -16,10 +16,10 @@
 ## 💡 Daily Quote
 <pre>
 Today's insight:  
-  Knowledge comes by taking things apart, but wisdom comes by putting things together. 
+  The future belongs to those who believe in the beauty of their dreams. 
 </pre>
 The Daily Quote will be updated automatically every 30 minutes!! [How can I do that?](https://github.com/dinosore0/dinosore0)
-## 🌟 Experiences (1740 days)
+## 🌟 Experiences (1741 days)
 
 ### 🧮 Programming languages
 
