@@ -16,10 +16,10 @@
 ## 💡 Daily Quote
 <pre>
 Today's insight:  
-  You can't make positive choices for the rest of your life without an environment that makes those choices easy, natural, and enjoyable. 
+  Always be yourself, express yourself, have faith in yourself, do not go out and look for a successful personality and duplicate it. 
 </pre>
 The Daily Quote will be updated automatically every 30 minutes!! [How can I do that?](https://github.com/dinosore0/dinosore0)
-## 🌟 Experiences (1744 days)
+## 🌟 Experiences (1745 days)
 
 ### 🧮 Programming languages
 
