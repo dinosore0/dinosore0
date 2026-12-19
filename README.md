@@ -16,10 +16,10 @@
 ## 💡 Daily Quote
 <pre>
 Today's insight:  
-  Always be yourself, express yourself, have faith in yourself, do not go out and look for a successful personality and duplicate it. 
+  I hated every minute of training, but I said, 'Don't quit. Suffer now and live the rest of your life as a champion.' 
 </pre>
 The Daily Quote will be updated automatically every 30 minutes!! [How can I do that?](https://github.com/dinosore0/dinosore0)
-## 🌟 Experiences (1745 days)
+## 🌟 Experiences (1746 days)
 
 ### 🧮 Programming languages
 
